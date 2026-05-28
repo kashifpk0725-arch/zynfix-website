@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zynfix | Infinite Baby Choices — Premium Newborn Store Pakistan</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body class="bg-cream-bg text-charcoal-brand select-none min-h-screen flex flex-col justify-between">
+
+    <!-- Sticky Navigation Bar Header -->
+    <header id="sticky-nav-header" class="fixed top-0 inset-x-0 py-4 bg-white border-b border-orange-50/15 z-30 transition-all duration-300">
+      <div class="container mx-auto px-4 max-w-7xl flex items-center justify-between">
+        <!-- Logo Left -->
+        <a href="/index.html" class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-orange-brand rounded-2xl flex items-center justify-center font-bold text-white shadow-md">Z</div>
+          <div>
+            <span class="text-base sm:text-lg font-display font-black tracking-tight text-charcoal-brand block leading-none">
+              Zynfix <span class="text-[8px] font-mono text-orange-brand font-bold bg-orange-100/50 px-1 rounded uppercase tracking-wider">[LOGO]</span>
+            </span>
+            <span class="text-[8px] sm:text-[9px] text-orange-brand/80 font-bold uppercase tracking-widest block mt-0.5">Infinite Choices</span>
+          </div>
+        </a>
+
+        <!-- Menu Center (Desktop) -->
+        <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider">
+          <a href="/index.html" class="text-orange-brand">Home</a>
+          <a href="/shop.html" class="text-charcoal-light/75 hover:text-orange-brand transition-colors">Shop All</a>
+          <a href="/track.html" class="text-charcoal-light/75 hover:text-orange-brand transition-colors">Track Order</a>
+          <a href="/about.html" class="text-charcoal-light/75 hover:text-orange-brand transition-colors">About Us</a>
+          <a href="/faq.html" class="text-charcoal-light/75 hover:text-orange-brand transition-colors">FAQs</a>
+          <a href="/contact.html" class="text-charcoal-light/75 hover:text-orange-brand transition-colors">Contact Us</a>
+        </nav>
+
+        <!-- Navigation Buttons Right (WhatsApp Desk/Mobile Hamburger) -->
+        <div class="flex items-center gap-2">
+          <!-- WhatsApp Button desk -->
+          <a href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20Zynfix,%20I%20want%20to%20query%20about%20your%20baby%20products." target="_blank" class="hidden sm:inline-flex items-center gap-1.5 px-4.5 py-2.5 bg-[#22C55E] hover:bg-[#1eb050] text-white text-xs font-bold uppercase tracking-wider rounded-full shadow-sm shadow-[#22c55e]/20 transition-colors">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.1 1.45 4.81 1.452 5.518 0 10.011-4.492 10.014-10.011.002-2.673-1.03-5.188-2.909-7.07C16.681 1.639 14.183.6 11.514.6 5.996.6 1.5.508 1.498 10.03c-.001 1.714.453 3.39 1.402 4.904l-.992 3.626 3.715-.974z"/>
+            </svg>
+            Ask Us
+          </a>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button id="mobile-menu-open-btn" class="md:hidden p-2 text-charcoal-brand hover:text-orange-brand transition-colors focus:outline-none" aria-label="Open Navigation Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Nav Slide/Fader Panel with backdrop -->
+    <div id="mobile-nav-backdrop" class="fixed inset-0 bg-black/40 z-40 hidden transition-opacity duration-300"></div>
+    <div id="mobile-nav-panel" class="fixed top-0 bottom-0 right-0 w-72 max-w-full bg-white z-50 transform translate-x-full transition-transform duration-300 soft-shadow flex flex-col justify-between">
+      <div class="p-6">
+        <div class="flex items-center justify-between pb-6 border-b border-gray-100">
+          <div class="flex items-center gap-1.5">
+            <div class="w-8 h-8 bg-orange-brand rounded-xl flex items-center justify-center font-bold text-white shadow-xs text-sm">Z</div>
+            <span class="text-sm font-display font-bold text-charcoal-brand uppercase">Zynfix Store</span>
+          </div>
+          <button id="mobile-menu-close-btn" class="text-charcoal-brand hover:text-orange-brand p-1" aria-label="Close menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <nav class="flex flex-col gap-4.5 mt-8 text-sm font-bold uppercase tracking-wider">
+          <a href="/index.html" class="text-orange-brand pb-1.5 border-b border-orange-50/15">Home</a>
+          <a href="/shop.html" class="text-charcoal-light/80 hover:text-orange-brand pb-1.5 border-b border-orange-50/15 transition-colors">Shop All</a>
+          <a href="/track.html" class="text-charcoal-light/80 hover:text-orange-brand pb-1.5 border-b border-orange-50/15 transition-colors">Track Order</a>
+          <a href="/about.html" class="text-charcoal-light/80 hover:text-orange-brand pb-1.5 border-b border-orange-50/15 transition-colors">About Us</a>
+          <a href="/faq.html" class="text-charcoal-light/80 hover:text-orange-brand pb-1.5 border-b border-orange-50/15 transition-colors">FAQs</a>
+          <a href="/contact.html" class="text-charcoal-light/80 hover:text-orange-brand pb-1.5 transition-colors">Contact Us</a>
+        </nav>
+      </div>
+
+      <div class="p-6 bg-orange-brand-light/20 border-t border-orange-50/40">
+        <p class="text-[10px] text-charcoal-light/50 font-bold uppercase tracking-wider mb-2">Infinite Baby Choices</p>
+        <a href="https://wa.me/923001234567" target="_blank" class="w-full py-3 bg-[#22C55E] hover:bg-[#1eb050] text-white text-xs font-bold uppercase rounded-xl flex items-center justify-center gap-2 transition-colors">
+          WhatsApp Chat
+        </a>
+      </div>
+    </div>
+
+
+    <!-- Main Page Content Structure -->
+    <main class="flex-grow pt-24">
+
+      <!-- HERO BANNER SECTION -->
+      <section class="relative bg-gradient-to-br from-orange-brand-light/35 via-white to-orange-brand-light/10 py-12 sm:py-20 lg:py-28 overflow-hidden">
+        <div class="container mx-auto px-4 max-w-7xl relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 flex flex-col items-start text-left">
+            <!-- Pakistani Focus Badge -->
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-orange-100 rounded-full text-[10px]/normal font-semibold text-orange-brand font-display uppercase tracking-widest mb-4 shadow-xs">
+              <span class="w-2 h-2 rounded-full bg-orange-brand animate-ping"></span>
+              🇵🇰 Pakistan's Trust Newborn Haven
+            </span>
+            
+            <!-- Dual Headline: Urdu + English -->
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-display font-extrabold text-charcoal-brand leading-[1.12] tracking-tight">
+              بے انتہا انتخاب - آپ کے بچے کے لیے بہترین 
+              <span class="text-orange-brand hover:scale-105 block transition-transform duration-300 mt-2 font-black">Infinite Choices for Your Baby</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-charcoal-light/80 max-w-xl mt-4 leading-relaxed font-sans font-medium">
+              Explore Zynfix's premium collection of 100% baby-safe, hypoallergenic clothes, non-toxic bibs, and temperature-controlled baths. Curated intentionally for precious Pakistani infants to secure ultimate safety and infinite cozy sleep cycles.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-8 w-full sm:w-auto">
+              <!-- CTA button -->
+              <a href="/shop.html" class="px-8 py-4 bg-orange-brand hover:bg-orange-brand-hover text-white text-sm font-bold uppercase tracking-wider rounded-2xl soft-shadow transition-colors flex items-center justify-center gap-2">
+                Shop Premium Collection
+                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+              <a href="#how-we-care" class="px-6 py-4 bg-white hover:bg-orange-50/20 text-charcoal-brand text-xs font-bold uppercase tracking-widest rounded-2xl border border-orange-100 flex items-center justify-center transition-colors">
+                Our Materials Story
+              </a>
+            </div>
+          </div>
+
+          <!-- Creative Banner Graphic -->
+          <div class="lg:col-span-5 relative flex items-center justify-center">
+            <!-- Ambient Backdrop blur -->
+            <div class="absolute w-72 h-72 bg-orange-200/40 rounded-full blur-3xl -z-10"></div>
+            
+            <div class="w-full max-w-sm bg-white p-6 rounded-3xl soft-shadow border border-orange-100 relative group">
+              <!-- Animated bunny sticker representation -->
+              <div class="absolute -top-6 -left-6 bg-orange-brand text-white text-[10px] font-extrabold px-3 py-1.5 rounded-full rotate-[-12.5deg] shadow-md uppercase tracking-wide">
+                100% Cotton
+              </div>
+              
+              <!-- Clean placeholder representation matching [PRODUCT_IMAGE] directives with custom drawing -->
+              <div class="bg-gradient-to-br from-pink-50 to-orange-100/30 rounded-2xl h-64 flex flex-col justify-center items-center relative overflow-hidden">
+                <p class="font-mono text-[11px] text-orange-brand font-bold uppercase tracking-widest mb-2">[PRODUCT_IMAGE]</p>
+                <span class="text-xs text-charcoal-light/70 font-semibold max-w-[200px] text-center px-4 leading-normal">Premium Born Swaddles &amp; Rompers</span>
+                
+                <svg class="absolute -bottom-4 right-2 text-orange-200/15 w-24 h-24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+              </div>
+
+              <!-- Quick spec item card -->
+              <div class="mt-4 flex justify-between items-center bg-orange-brand-light/35 p-3 rounded-xl border border-orange-100/40">
+                <div>
+                  <h4 class="text-xs font-bold text-charcoal-brand">Swaddles Duo Box</h4>
+                  <span class="text-[10px] text-orange-brand font-bold">Rs. 1,750 (COD Accepted)</span>
+                </div>
+                <!-- Mini CTA directly into order modal of ID 4 -->
+                <button onclick="openOrderModalWithProduct(4)" class="p-2 bg-orange-brand hover:bg-orange-brand-hover text-white rounded-lg transition-colors cursor-pointer" aria-label="Order swaddles">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M12 4v16m8-8H4"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST BADGES STRIP SECTION -->
+      <section class="bg-white border-y border-orange-50/15 py-6">
+        <div class="container mx-auto px-4 max-w-7xl">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 items-center text-center">
+            
+            <!-- Cash on Delivery -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 p-2">
+              <div class="w-11 h-11 rounded-full bg-orange-brand-light flex items-center justify-center text-orange-brand">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-wider leading-none">Cash on Delivery</h4>
+                <p class="text-[9px] text-charcoal-light/65 mt-0.5">Pay safely at your doorstep</p>
+              </div>
+            </div>
+
+            <!-- Safe Materials -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 p-2">
+              <div class="w-11 h-11 rounded-full bg-orange-brand-light flex items-center justify-center text-orange-brand">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-wider leading-none">100% Baby Safe</h4>
+                <p class="text-[9px] text-charcoal-light/65 mt-0.5">Hypoallergenic, BPA free cotton</p>
+              </div>
+            </div>
+
+            <!-- Fast Delivery -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 p-2">
+              <div class="w-11 h-11 rounded-full bg-orange-brand-light flex items-center justify-center text-orange-brand">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-wider leading-none">Fast Delivery</h4>
+                <p class="text-[9px] text-charcoal-light/65 mt-0.5">Shipped in 24h via Leopards</p>
+              </div>
+            </div>
+
+            <!-- Easy Returns -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 p-2">
+              <div class="w-11 h-11 rounded-full bg-orange-brand-light flex items-center justify-center text-orange-brand">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H17"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-wider leading-none">Easy 7-Day Cover</h4>
+                <p class="text-[9px] text-charcoal-light/65 mt-0.5">No-questions-asked changeovers</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PRODUCTS SECTION -->
+      <section class="py-12 sm:py-20 lg:py-24 container mx-auto px-4 max-w-7xl">
+        <div class="text-center mb-10 sm:mb-14 flex flex-col items-center">
+          <span class="text-[10px] uppercase font-bold text-orange-brand tracking-widest bg-orange-brand-light px-3.5 py-1 rounded-full mb-2">Our Top Favorites</span>
+          <h2 class="text-2xl sm:text-4xl font-display font-black text-charcoal-brand mb-3">Mothers' Favorite Essentials</h2>
+          <p class="text-xs sm:text-sm text-charcoal-light/60 max-w-md font-medium leading-relaxed">Discover our six highest voted baby essentials. High-certified threads, safe silicone contours, and warm designs for Pakistan's sweet toddlers.</p>
+        </div>
+
+        <!-- Rendered dynamically by scripts.js for featured list -->
+        <div id="featured-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Dynamic injections from scripts.js -->
+        </div>
+
+        <div class="mt-12 text-center">
+          <a href="/shop.html" class="inline-flex items-center gap-1 bg-white hover:bg-orange-50/15 text-orange-brand font-bold text-xs uppercase tracking-widest border border-orange-200 hover:border-orange-brand py-3.5 px-8 rounded-full shadow-sm shadow-orange-100 transition-colors">
+            View All 12 Products
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE ZYNFIX SECTION (4 Icons with points) -->
+      <section id="how-we-care" class="bg-white py-12 sm:py-20 lg:py-24 border-y border-orange-50/15">
+        <div class="container mx-auto px-4 max-w-7xl">
+          <div class="text-center mb-12 sm:mb-16 flex flex-col items-center">
+            <span class="text-[10px] uppercase font-bold text-orange-brand tracking-widest bg-orange-brand-light px-3.5 py-1 rounded-full mb-2">Safe Care Philosophy</span>
+            <h2 class="text-2xl sm:text-4xl font-display font-black text-charcoal-brand">Why Pakistani Mothers Love Zynfix</h2>
+            <p class="text-xs sm:text-sm text-charcoal-light/60 max-w-md mt-2 font-medium">Providing absolute confidence on fabrics, closures, and tools to relieve motherhood stress.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            <!-- Point 1 -->
+            <div class="p-6 bg-cream-bg/70 rounded-3xl border border-orange-100/20 soft-shadow text-center">
+              <div class="w-14 h-14 bg-orange-brand text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-charcoal-brand text-base mb-2">Mommy-Approved Softness</h3>
+              <p class="text-xs text-charcoal-light/70 leading-relaxed font-semibold">100% pure long-fiber biological cotton. Naturally breathable, avoiding neonatal temperature sweats.</p>
+            </div>
+
+            <!-- Point 2 -->
+            <div class="p-6 bg-cream-bg/70 rounded-3xl border border-orange-100/20 soft-shadow text-center">
+              <div class="w-14 h-14 bg-orange-brand text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 009 11V9a5 5 0 00-10 0v2c0 4.04 1.61 7.698 4.223 10.384m3.44-2.04A13.934 13.934 0 0012 15V9a5 5 0 0110 0v2c0 2.22-.81 4.25-2.156 5.824m-3.44-2.04a13.96 13.96 0 010-3.32M9 11h3m2 3.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-charcoal-brand text-base mb-2">Zero Toxins Guarantee</h3>
+              <p class="text-xs text-charcoal-light/70 leading-relaxed font-semibold">All glass, feeding, and pacifier elements are constructed with food-grade silicone free of BPA/PVC.</p>
+            </div>
+
+            <!-- Point 3 -->
+            <div class="p-6 bg-cream-bg/70 rounded-3xl border border-orange-100/20 soft-shadow text-center">
+              <div class="w-14 h-14 bg-orange-brand text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-charcoal-brand text-base mb-2">Ergonomic Newborn Fits</h3>
+              <p class="text-xs text-charcoal-light/70 leading-relaxed font-semibold">Scientifically tailored seam boundaries and dynamic zippers allowing diaper alterations without infant cryouts.</p>
+            </div>
+
+            <!-- Point 4 -->
+            <div class="p-6 bg-cream-bg/70 rounded-3xl border border-orange-100/20 soft-shadow text-center">
+              <div class="w-14 h-14 bg-orange-brand text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-charcoal-brand text-base mb-2">Proudly Made for PK</h3>
+              <p class="text-xs text-charcoal-light/70 leading-relaxed font-semibold">Localized designs matching cultural, environmental, and temperature constraints of Pakistan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CUSTOMER TESTIMONIALS SECTION (3 Placeholders) -->
+      <section class="py-12 sm:py-20 lg:py-24 container mx-auto px-4 max-w-7xl">
+        <div class="text-center mb-10 sm:mb-14 flex flex-col items-center">
+          <span class="text-[10px] uppercase font-bold text-orange-brand tracking-widest bg-orange-brand-light px-3.5 py-1 rounded-full mb-2">Verified Feedbacks</span>
+          <h2 class="text-2xl sm:text-4xl font-display font-black text-charcoal-brand mb-3">Loved by Real Pakistani Moms</h2>
+          <p class="text-xs sm:text-sm text-charcoal-light/60 max-w-sm font-medium">Stories of safety, soft washes, and relief sleep from mothers who chose Zynfix.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 text-left">
+          <!-- Slide 1 -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-orange-50/20 soft-shadow relative">
+            <div class="absolute -top-3 -right-3 w-10 h-10 bg-orange-brand-light text-orange-brand rounded-full flex items-center justify-center font-bold text-lg">“</div>
+            <div class="flex text-amber-400 text-xs gap-1 mb-4">★ ★ ★ ★ ★</div>
+            <p class="text-xs sm:text-sm text-charcoal-light/85 leading-relaxed italic mb-6">"I ordered the Organic Cotton Rompers and Swaddle package for my newborn. The cloth material is incredibly soft! Even after 10 machine washes, there is no piling or fuzz. Hand-down the best baby clothes in Karachi. Cash on delivery was super fast too!"</p>
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-orange-brand-light flex items-center justify-center text-xs text-orange-brand font-bold">AK</div>
+              <div>
+                <h4 class="text-xs font-bold text-charcoal-brand">Ayesha Khan</h4>
+                <p class="text-[10px] text-charcoal-light/45">Verified Mother — Karachi</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-orange-50/20 soft-shadow relative">
+            <div class="absolute -top-3 -right-3 w-10 h-10 bg-orange-brand-light text-orange-brand rounded-full flex items-center justify-center font-bold text-lg">“</div>
+            <div class="flex text-amber-400 text-xs gap-1 mb-4">★ ★ ★ ★ ★</div>
+            <p class="text-xs sm:text-sm text-charcoal-light/85 leading-relaxed italic mb-6">"Was skeptical of buying kids toys online, but Zynfix smart folding bathtub exceeded expectations. The heat sensitive drain is literally life-saving, changes white immediately if water becomes warmer. Delivery to Rawalpindi in just two days."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-orange-brand-light flex items-center justify-center text-xs text-orange-brand font-bold">ZB</div>
+              <div>
+                <h4 class="text-xs font-bold text-charcoal-brand">Zainab Bibi</h4>
+                <p class="text-[10px] text-charcoal-light/45">Verified Mother — Rawalpindi</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-orange-50/20 soft-shadow relative">
+            <div class="absolute -top-3 -right-3 w-10 h-10 bg-orange-brand-light text-orange-brand rounded-full flex items-center justify-center font-bold text-lg">“</div>
+            <div class="flex text-amber-400 text-xs gap-1 mb-4">★ ★ ★ ★ ★</div>
+            <p class="text-xs sm:text-sm text-charcoal-light/85 leading-relaxed italic mb-6">"Highly recommend their silicon bibs. My little 8 month old makes massive food mess, but these wash instantly with just soap. Buying from their Shop page was simple. Looking forward to more baby items under Infinite Choices!"</p>
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-orange-brand-light flex items-center justify-center text-xs text-orange-brand font-bold">SM</div>
+              <div>
+                <h4 class="text-xs font-bold text-charcoal-brand">Sana Malik</h4>
+                <p class="text-[10px] text-charcoal-light/45">Verified Mother — Lahore</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTAGRAM FEED PLACEHOLDER STRIP -->
+      <section class="bg-white py-12 border-t border-orange-50/15">
+        <div class="container mx-auto px-4 max-w-7xl">
+          <div class="flex items-center justify-between mb-8">
+            <div>
+              <h3 class="text-lg font-display font-extrabold text-charcoal-brand">Join our Instagram Community</h3>
+              <p class="text-xs text-charcoal-light/60">Share your sweet moments wearing Zynfix using <span class="text-orange-brand font-bold">#ZynfixMoments</span></p>
+            </div>
+            <a href="https://instagram.com" target="_blank" class="text-xs text-orange-brand font-extrabold uppercase hover:underline">Follow @Zynfix</a>
+          </div>
+
+          <!-- Feed grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="bg-gray-50 rounded-2xl relative overflow-hidden group aspect-square">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3 text-[10px] text-white opacity-0 group-hover:opacity-100 transition-opacity">@zunarah.ali</div>
+              <div class="w-full h-full flex flex-col items-center justify-center font-mono text-[9px] text-charcoal-light/65 uppercase tracking-widest bg-orange-brand-light/30">
+                <span>[PRODUCT_IMAGE]</span>
+                <span class="text-[8px] font-sans lowercase text-charcoal-light/40 font-semibold mt-1">Baby in Cotton Romper</span>
+              </div>
+            </div>
+            <div class="bg-gray-50 rounded-2xl relative overflow-hidden group aspect-square">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3 text-[10px] text-white opacity-0 group-hover:opacity-100 transition-opacity">@mirha.fatima</div>
+              <div class="w-full h-full flex flex-col items-center justify-center font-mono text-[9px] text-charcoal-light/65 uppercase tracking-widest bg-orange-brand-light/35 animate-pulse">
+                <span>[PRODUCT_IMAGE]</span>
+                <span class="text-[8px] font-sans lowercase text-charcoal-light/40 font-semibold mt-1">SmartTemp Bath playing</span>
+              </div>
+            </div>
+            <div class="bg-gray-50 rounded-2xl relative overflow-hidden group aspect-square">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3 text-[10px] text-white opacity-0 group-hover:opacity-100 transition-opacity">@mommy_diaries_pk</div>
+              <div class="w-full h-full flex flex-col items-center justify-center font-mono text-[9px] text-charcoal-light/65 uppercase tracking-widest bg-orange-brand-light/30">
+                <span>[PRODUCT_IMAGE]</span>
+                <span class="text-[8px] font-sans lowercase text-charcoal-light/40 font-semibold mt-1">Adjustable SilcoBib feed</span>
+              </div>
+            </div>
+            <div class="bg-gray-50 rounded-2xl relative overflow-hidden group aspect-square">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3 text-[10px] text-white opacity-0 group-hover:opacity-100 transition-opacity">@sweet_baby_pk</div>
+              <div class="w-full h-full flex flex-col items-center justify-center font-mono text-[9px] text-charcoal-light/65 uppercase tracking-widest bg-orange-brand-light/35">
+                <span>[PRODUCT_IMAGE]</span>
+                <span class="text-[8px] font-sans lowercase text-charcoal-light/40 font-semibold mt-1">Bedding cradle rotating toy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER WITH QUICK LINKS -->
+    <footer class="bg-white border-t border-orange-100/60 pt-16 pb-8">
+      <div class="container mx-auto px-4 max-w-7xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-12 border-b border-gray-100 items-start">
+          
+          <!-- Column 1: Brand Info -->
+          <div class="lg:col-span-5 flex flex-col items-start">
+            <div class="flex items-center gap-2 mb-4">
+              <div class="w-10 h-10 bg-orange-brand rounded-2xl flex items-center justify-center font-bold text-white shadow-sm">Z</div>
+              <div>
+                <span class="text-base sm:text-lg font-display font-black text-charcoal-brand block leading-none">
+                  Zynfix <span class="text-[8px] font-mono text-orange-brand font-bold bg-orange-100/50 px-1 rounded uppercase tracking-wider">[LOGO]</span>
+                </span>
+                <span class="text-[9px] text-orange-brand/80 font-bold uppercase tracking-widest block mt-0.5">Infinite Choices</span>
+              </div>
+            </div>
+            <p class="text-xs text-charcoal-light/75 leading-relaxed max-w-sm font-medium mb-6">
+              Zynfix is Pakistan's leading premium baby care and neonatal product brand, offering infinite choices under rigorous non-toxic certifications. Built intentionally with love to assist newborn moms.
+            </p>
+            <div class="flex items-center gap-2 bg-[#22C55E]/10 px-3.5 py-2.5 rounded-xl border border-[#22C55E]/20 text-[11px] text-[#1eb050] font-bold">
+              <svg class="w-4 h-4 fill-current animate-pulse" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.1 1.45 4.81 1.452 5.518 0 10.011-4.492 10.014-10.011.002-2.673-1.03-5.188-2.909-7.07C16.681 1.639 14.183.6 11.514.6 5.996.6 1.5.508 1.498 10.03c-.001 1.714.453 3.39 1.402 4.904l-.992 3.626 3.715-.974z"/></svg>
+              <span>SUPPORT: <a href="https://wa.me/923001234567" target="_blank" class="hover:underline">0300 1234567 [YOUR_WHATSAPP_NUMBER]</a></span>
+            </div>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div class="lg:col-span-3">
+            <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-widest mb-4 font-display">Discover Zynfix</h4>
+            <div class="flex gap-10">
+              <ul class="text-xs space-y-3 font-semibold text-charcoal-light/80">
+                <li><a href="/index.html" class="hover:text-orange-brand transition-colors">Home</a></li>
+                <li><a href="/shop.html" class="hover:text-orange-brand transition-colors">Shop Catalog</a></li>
+                <li><a href="/track.html" class="hover:text-orange-brand transition-colors">Track Shipment</a></li>
+                <li><a href="/about.html" class="hover:text-orange-brand transition-colors">Our Story</a></li>
+              </ul>
+              <ul class="text-xs space-y-3 font-semibold text-charcoal-light/80">
+                <li><a href="/faq.html" class="hover:text-orange-brand transition-colors">FAQs</a></li>
+                <li><a href="/contact.html" class="hover:text-orange-brand transition-colors">Contact US</a></li>
+                <li><a href="https://wa.me/923001234567" target="_blank" class="hover:text-orange-brand transition-colors">Consultation</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 3: Contact Info & Support -->
+          <div class="lg:col-span-4 rounded-3xl p-5 bg-cream-bg border border-orange-50 font-display">
+            <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-widest mb-3">Reach Our Hotline</h4>
+            <ul class="text-xs space-y-3 font-semibold text-charcoal-light">
+              <li class="flex items-center gap-3">
+                <span class="w-7 h-7 bg-white rounded-lg border border-orange-100 flex items-center justify-center text-orange-brand text-[10px]/none font-black">✉</span> 
+                <span>Email: <a href="mailto:hello@zynfix.com" class="hover:underline lowercase font-sans font-bold text-charcoal-brand text-[11px]">[YOUR_EMAIL] (hello@zynfix.com)</a></span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-7 h-7 bg-white rounded-lg border border-orange-100 flex items-center justify-center text-orange-brand text-[10px]/none font-black">⌚</span>
+                <span>Hours: Mon - Sat (9:00 AM - 9:00 PM)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-7 h-7 bg-white rounded-lg border border-orange-100 flex items-center justify-center text-orange-brand text-[10px]/none font-black">🏠</span>
+                <span>Hub: Clifton Block-5, Karachi, PK</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between mt-8 text-[11px] text-charcoal-light/50 font-medium">
+          <p>© 2026 Zynfix Pakistan. Powered by Zynfix "Infinite Choices™". COD deliveries guaranteed nationwide.</p>
+          <div class="flex gap-4 mt-4 sm:mt-0 font-bold uppercase tracking-widest text-[9px]">
+            <a href="https://instagram.com" target="_blank" class="hover:text-orange-brand">Instagram</a>
+            <span class="text-gray-200">|</span>
+            <a href="https://facebook.com" target="_blank" class="hover:text-orange-brand">Facebook</a>
+            <span class="text-gray-200">|</span>
+            <a href="#" class="hover:text-orange-brand">Top</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fixed Floating WhatsApp Button (Bottom Right) -->
+    <a href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20Zynfix,%20I'm%20visiting%20your%20baby%20products%20store%20and%20need%20assistance." target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-[#22C55E] text-white rounded-full flex items-center justify-center shadow-lg hover:bg-[#1eb050] hover:scale-105 transition-all duration-300 z-40 whatsapp-pulse" aria-label="Order on WhatsApp">
+      <!-- WhatsApp SVG -->
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.1 1.45 4.81 1.452 5.518 0 10.011-4.492 10.014-10.011.002-2.673-1.03-5.188-2.909-7.07C16.681 1.639 14.183.6 11.514.6 5.996.6 1.5.508 1.498 10.03c-.001 1.714.453 3.39 1.402 4.904l-.992 3.626 3.715-.974z"/>
+      </svg>
+    </a>
+
+
+    <!-- ORDER FORM MODAL COMPONENT (Reused in all pages) -->
+    <div id="order-modal-overlay" class="fixed inset-0 bg-black/50 z-40 hidden backdrop-blur-sm transition-opacity duration-300"></div>
+    <div id="order-form-modal" class="fixed inset-0 z-40 flex items-center justify-center p-4 overflow-y-auto hidden pointer-events-none">
+      <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 soft-shadow border border-orange-50 relative pointer-events-auto max-h-[90vh] overflow-y-auto transform transition-transform duration-300">
+        <button id="order-modal-close-btn" class="absolute top-4 right-4 text-charcoal-light/40 hover:text-charcoal-brand transition-colors p-2 text-lg">✕</button>
+        
+        <div class="flex items-center gap-1.5 mb-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span class="text-[9px] text-[#1eb050] font-bold uppercase tracking-widest font-display">Cash on Delivery checkout — [WEBHOOK_URL_PLACEHOLDER]</span>
+        </div>
+        
+        <h3 class="text-xl font-display font-extrabold text-charcoal-brand mb-1">Confirm Shipping Address</h3>
+        <p class="text-[11px] text-charcoal-light/60 mb-6">Free Cash on Delivery on orders above Rs. 2,000 across PK.</p>
+        
+        <form id="order-submit-form" class="space-y-4">
+          <!-- Autofilled product details -->
+          <div>
+            <label class="block text-[10px] font-bold text-charcoal-light/75 uppercase tracking-wider mb-1.5 font-display">Selected Baby Product</label>
+            <input type="text" id="order-product-name" readonly class="w-full bg-orange-brand-light/30 border border-orange-100 rounded-xl px-4 py-3 text-xs font-bold text-charcoal-brand focus:outline-none">
+          </div>
+
+          <!-- Quantity with interactive counters -->
+          <div>
+            <label class="block text-[10px] font-bold text-charcoal-light/75 uppercase tracking-wider mb-1.5 font-display">Quantity</label>
+            <div class="flex items-center gap-2">
+              <button type="button" id="order-qty-minus" class="w-10 h-10 bg-gray-50 hover:bg-orange-100 text-charcoal-brand font-bold text-sm rounded-xl border border-gray-100 flex items-center justify-center transition-colors cursor-pointer select-none">-</button>
+              <input type="number" id="order-product-qty" value="1" min="1" readonly class="w-16 h-10 bg-white border border-gray-100 rounded-xl px-2 text-center text-xs font-bold text-charcoal-brand focus:outline-none">
+              <button type="button" id="order-qty-plus" class="w-10 h-10 bg-gray-50 hover:bg-orange-100 text-charcoal-brand font-bold text-sm rounded-xl border border-gray-100 flex items-center justify-center transition-colors cursor-pointer select-none">+</button>
+            </div>
+          </div>
+
+          <!-- Price breakdown Summary -->
+          <div id="order-price-summary" class="bg-cream-bg p-4 rounded-2xl border border-orange-100/30">
+            <!-- Populated dynamically via scriptsJS -->
+          </div>
+
+          <div class="h-px bg-gray-100/70 my-4"></div>
+
+          <h4 class="text-xs font-bold text-charcoal-brand uppercase tracking-widest font-display mb-3">Delivery Information</h4>
+
+          <div class="space-y-3.5">
+            <div>
+              <label class="block text-[10px] font-bold text-charcoal-light/70 uppercase tracking-wider mb-1">Your Full Name <span class="text-orange-brand">*</span></label>
+              <input type="text" id="customer-name" required placeholder="Ayesha Khan" class="w-full bg-white border border-gray-200 focus:border-orange-brand focus:ring-1 focus:ring-orange-brand rounded-xl px-4 py-3 text-xs text-charcoal-brand focus:outline-none transition-colors">
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-[10px] font-bold text-charcoal-light/70 uppercase tracking-wider mb-1">Mobile WhatsApp Number <span class="text-orange-brand">*</span></label>
+                <input type="tel" id="customer-phone" required placeholder="0300 1234567" class="w-full bg-white border border-gray-200 focus:border-orange-brand focus:ring-1 focus:ring-orange-brand rounded-xl px-4 py-3 text-xs text-charcoal-brand focus:outline-none transition-colors">
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold text-charcoal-light/70 uppercase tracking-wider mb-1">Delivery City <span class="text-orange-brand">*</span></label>
+                <select id="customer-city" required class="w-full bg-white border border-gray-200 focus:border-orange-brand focus:ring-1 focus:ring-orange-brand rounded-xl px-4 py-3 text-xs text-charcoal-brand focus:outline-none transition-colors cursor-pointer">
+                  <option value="">Select City</option>
+                  <option value="Karachi">Karachi</option>
+                  <option value="Lahore">Lahore</option>
+                  <option value="Islamabad">Islamabad</option>
+                  <option value="Rawalpindi">Rawalpindi</option>
+                  <option value="Faisalabad">Faisalabad</option>
+                  <option value="Multan">Multan</option>
+                  <option value="Peshawar">Peshawar</option>
+                  <option value="Quetta">Quetta</option>
+                  <option value="Sialkot">Sialkot</option>
+                  <option value="Gujranwala">Gujranwala</option>
+                  <option value="Other">Other Pakistani City</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[10px] font-bold text-charcoal-light/70 uppercase tracking-wider mb-1">Complete Delivery Address <span class="text-orange-brand">*</span></label>
+              <input type="text" id="customer-address" required placeholder="House#, Street#, Block/Area Name" class="w-full bg-white border border-gray-200 focus:border-orange-brand focus:ring-1 focus:ring-orange-brand rounded-xl px-4 py-3 text-xs text-charcoal-brand focus:outline-none transition-colors">
+            </div>
+
+            <div>
+              <label class="block text-[10px] font-bold text-charcoal-light/70 uppercase tracking-wider mb-1 font-display">Special Delivery Instructions <span class="text-charcoal-light/45">(Optional)</span></label>
+              <textarea id="order-notes" placeholder="Any requests for the Leopard Courier rider (e.g. deliver after 4 PM)" class="w-full bg-white border border-gray-200 focus:border-orange-brand focus:ring-1 focus:ring-orange-brand rounded-xl px-4 py-3 text-xs text-charcoal-brand focus:outline-none transition-colors h-14 resize-none"></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 bg-orange-brand hover:bg-orange-brand-hover text-white rounded-2xl font-bold uppercase tracking-wider soft-shadow transition-colors text-xs flex items-center justify-center gap-1.5 cursor-pointer mt-4">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Submit Order (Cash on Delivery)
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="/scripts.js"></script>
+  </body>
+</html>
